@@ -1,1 +1,2 @@
-The practice started.
+
+The practice started and continued
